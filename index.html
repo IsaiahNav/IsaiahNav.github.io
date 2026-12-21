@@ -1,136 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Isaiah Navarrete — Analyst Portfolio</title>
-  <meta name="description" content="Business Analytics portfolio: Python • SQL • Excel • Tableau. Case studies, dashboards, and projects." />
-  <meta property="og:title" content="Isaiah Navarrete — Analyst Portfolio" />
-  <meta property="og:description" content="Business Analytics portfolio: Python • SQL • Excel • Tableau. Case studies, dashboards, and projects." />
-  <meta property="og:type" content="website" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
-  <style>
-    :root{
-      --bg:#0b0c10;
-      --card:#111318;
-      --muted:#9aa4b2;
-      --text:#e8edf2;
-      --brand:#6ee7b7;
-      --accent:#60a5fa;
-      --ring:0 0 0 1.5px rgba(110,231,183,.35),0 0 0 8px rgba(110,231,183,.08);
-    }
-    *{box-sizing:border-box}
-    body{margin:0;font-family:Inter, Roboto, Arial, sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-    a{color:inherit;text-decoration:none}
-    .container{max-width:1100px;margin:0 auto;padding:20px}
-    header{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
-    .logo{display:flex;align-items:center;gap:12px}
-    .logo-circle{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;font-weight:800;color:#0b0c10}
-    nav a{margin-left:18px;opacity:.9}
-    nav a:hover{opacity:1}
-    .badge{background:rgba(110,231,183,.1);color:#bffadf;border:1px solid rgba(110,231,183,.25);padding:6px 10px;border-radius:999px;font-size:.85rem}
-    h1{font-size:clamp(32px, 5vw, 54px);margin:10px 0}
-    .muted{color:var(--muted)}
-    .lead{font-size:1.1rem;max-width:70ch}
-    .btn{display:inline-block;padding:12px 16px;border-radius:12px;margin:5px;border:1px solid rgba(255,255,255,.12)}
-    .btn.primary{background:linear-gradient(135deg,var(--brand),#86efac);color:#083a2b;font-weight:700}
-    .card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:16px;margin-bottom:20px}
-    .proj-title{font-weight:700;font-size:1.05rem}
-    footer{padding:32px 0 60px;color:#a0a8b4;font-size:.92rem}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isaiah Navarrete | Mortgage Operations &amp; Business Analytics</title>
+<meta name="description" content="Isaiah Navarrete, Disclosure Analyst at Cake Mortgage and CSUN Business Analytics graduate. Experience in non-QM lending, Excel reporting, and applied analytics.">
+<meta name="theme-color" content="#102b26">
+<style>
+:root{--ink:#172b26;--muted:#465e54;--paper:#f8f6ef;--line:#cbd4c7;--dark:#102b26;--teal:#146046;--lime:#d8f487;--white:#fffdf6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-underline-offset:.22em}
+a:focus-visible{outline:3px solid #be671f;outline-offset:5px}
+.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+.skip{position:absolute;top:.8rem;left:1rem;transform:translateY(-180%);background:var(--white);color:var(--dark);padding:.5rem 1rem;z-index:5}.skip:focus{transform:none}
+.top,.hero,.footer{background:var(--dark);color:var(--white)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;padding:1.15rem 0;border-bottom:1px solid #406056}
+.brand{display:inline-flex;align-items:center;gap:.72rem;text-decoration:none;font-weight:750}.monogram{display:grid;place-items:center;width:2.4rem;height:2.4rem;background:var(--lime);border-radius:50%;color:var(--dark);font-size:.82rem}
+nav{display:flex;flex-wrap:wrap;gap:.45rem 1.3rem}nav a{font-size:.93rem;text-decoration:none;color:#e2ede4}nav a:hover,.brand:hover{text-decoration:underline}
+.hero .wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center;padding:clamp(3.5rem,8vw,7rem) 0}
+.eyebrow,.num,.label{font-size:.86rem;letter-spacing:.095em;font-weight:800;text-transform:uppercase}.eyebrow{color:var(--lime);margin:0 0 .75rem}.label{color:var(--teal)}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.09;letter-spacing:-.04em}h1{font-size:clamp(3rem,6vw,6rem);max-width:10ch}h2{font-size:clamp(2.35rem,5vw,4rem)}h3{font-size:1.2rem;line-height:1.3}
+.intro{max-width:55ch;color:#e0ece3;margin-top:1.35rem;font-size:1.12rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.65rem}.btn{display:inline-flex;align-items:center;min-height:46px;border-radius:4px;padding:.65rem 1rem;text-decoration:none;font-weight:750;border:1px solid #829e8c}.btn:hover{text-decoration:underline}.primary{background:var(--lime);color:var(--dark);border-color:var(--lime)}
+.workflow{background:#173c34;border:1px solid #5a796a;border-radius:10px;padding:1.3rem 1.5rem}.workflow p{color:#d3e1d7}.workflow ol{list-style:none;padding:0;margin:.7rem 0 0;counter-reset:step}.workflow li{display:grid;grid-template-columns:2.4rem 1fr;gap:.55rem;counter-increment:step;padding:.9rem 0;border-top:1px solid #537467}.workflow li::before{content:"0" counter(step);color:var(--lime);font:700 .9rem/1.7 ui-monospace,monospace}.workflow strong{display:block}.workflow small{display:block;color:#d3e1d7;font-size:.92rem}
+.section{padding:clamp(3.2rem,7vw,5.5rem) 0}.section + .section{border-top:1px solid var(--line)}.section-head{display:grid;gap:.45rem;margin-bottom:1.65rem}.num{color:var(--teal)}.muted{color:var(--muted)}
+.experience{display:grid;grid-template-columns:1.55fr 1fr;gap:1rem}.tile{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:clamp(1.15rem,3vw,1.8rem)}.current{border-top:4px solid var(--teal)}.tile h3{margin:.43rem 0 .25rem}.tile ul{margin:.9rem 0 0;padding-left:1.22rem}.tile li+li{margin-top:.45rem}.past{display:grid;gap:1rem}.past p+p{margin-top:.65rem}
+.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.project{display:flex;flex-direction:column;align-items:flex-start}.project p{margin:.55rem 0 1rem}.project a{font-weight:750;color:var(--teal);margin-top:auto}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.tags{list-style:none;margin:.85rem 0 0;padding:0;display:flex;gap:.5rem;flex-wrap:wrap}.tags li{border:1px solid var(--line);border-radius:2rem;padding:.2rem .64rem;font-size:.92rem}
+.footer .wrap{padding:3rem 0}.footer p:not(.eyebrow){margin-top:.7rem;color:#d5e4d9}.footer-links{display:flex;flex-wrap:wrap;gap:.6rem 1.25rem;margin-top:1.1rem}.footer-links a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:780px){.hero .wrap,.experience,.edu{grid-template-columns:1fr}.projects{grid-template-columns:1fr}.hero .wrap{gap:2rem}.top .wrap{align-items:flex-start;flex-direction:column;gap:.75rem}h1{max-width:14ch}}
+@media(max-width:440px){.wrap{width:calc(100% - 32px)}nav{gap:.4rem 1rem}.workflow{padding:1rem}.cta .btn{justify-content:center}}
+</style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="logo">
-        <div class="logo-circle">IN</div>
-        <strong>Isaiah Navarrete</strong>
-      </div>
-      <nav>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
-
-    <section class="hero">
-      <span class="badge">📊 Analyst Portfolio</span>
-      <h1>Turning messy data into clear, decision‑ready insight.</h1>
-      <p class="lead muted">Dedicated professional with a B.S. in Business Analytics (CSUN, GPA 3.41). Skilled in Python, Tableau, and Excel with proven work ethic and strong attention to detail. Experienced in statistical methods, modeling, and visualization.</p>
-      <div>
-        <a class="btn primary" href="assets/resume.pdf" download>Download Résumé</a>
-        <a class="btn" href="mailto:isaiahrnav@gmail.com">Email</a>
-        <a class="btn" href="https://github.com/IsaiahNav" target="_blank">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/isaiahnavarrete" target="_blank">LinkedIn</a>
-      </div>
-    </section>
-
-    <section id="projects">
-      <h2>Featured Projects</h2>
-      <div class="card">
-        <div class="proj-title">Sleep and Health Analysis</div>
-        <p class="muted">Analyzed sleep patterns and their correlation with health indicators. Applied Python for cleaning, visualization, and regression modeling.</p>
-        <p><a href="https://github.com/IsaiahNav/Sleep-and-Health-Analysis" target="_blank">View on GitHub →</a></p>
-      </div>
-      <div class="card">
-        <div class="proj-title">Stroke Analysis</div>
-        <p class="muted">Performed classification modeling to predict stroke risk. Explored feature importance using Python libraries like scikit-learn and pandas.</p>
-        <p><a href="https://github.com/IsaiahNav/Stroke-Analysis" target="_blank">View on GitHub →</a></p>
-      </div>
-      <div class="card">
-        <div class="proj-title">Kickstarter Project Success Prediction</div>
-        <p class="muted">Built models to predict the success of Kickstarter campaigns. Cleaned data, engineered features, and applied logistic regression and decision trees.</p>
-        <p><a href="https://github.com/IsaiahNav/Kickstarter-Project-Analysis" target="_blank">View on GitHub →</a></p>
-      </div>
-    </section>
-
-    <section id="experience">
-      <h2>Experience</h2>
-      <div class="card">
-        <strong>Mailroom Supervisor (Promoted from File Clerk)</strong>
-        <p class="muted">Lewis, Marenstein, Wicke, Sherwin & Lee, LLP • Feb 2025 – Present</p>
-        <ul>
-          <li>Promoted in July 2025 after consistently exceeding expectations and demonstrating leadership.</li>
-          <li>Supervised new staff on document handling procedures.</li>
-          <li>Digitized sensitive legal documents using scanning, photocopying, and processing tools.</li>
-        </ul>
-      </div>
-      <div class="card">
-        <strong>Dean's Student Assistant</strong>
-        <p class="muted">California State University, Northridge • Aug 2021 – July 2024</p>
-        <ul>
-          <li>Provided trusted support to students and staff, handling sensitive inquiries and logistics.</li>
-          <li>Improved processes for office deliveries, payments, and escalations.</li>
-          <li>Managed Google Calendar, coordinated events, and created Excel sheets for leadership.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="skills">
-      <h2>Skills</h2>
-      <div class="card">
-        <p>Python (pandas, NumPy, scikit-learn) • SQL • Tableau • Excel (Power Query, Modeling) • Data Cleaning • Visualization • Forecasting • Statistical Methods • Research • Reporting • Stakeholder Storytelling</p>
-      </div>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <div class="card">
-        <p>Email: <a href="mailto:isaiahrnav@gmail.com">isaiahrnav@gmail.com</a></p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/isaiahnavarrete" target="_blank">linkedin.com/in/isaiahnavarrete</a></p>
-        <p>GitHub: <a href="https://github.com/IsaiahNav" target="_blank">github.com/IsaiahNav</a></p>
-        <p>Phone: (424) 209-5717</p>
-      </div>
-    </section>
-
-    <footer>
-      <p>© <span id="year"></span> Isaiah Navarrete • Built with HTML/CSS • Hosted on GitHub Pages</p>
-    </footer>
-  </div>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-</body>
-</html>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="./"><span class="monogram" aria-hidden="true">IN</span>Isaiah Navarrete</a>
+<nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav></div></header>
+<main id="main">
+<section class="hero" aria-labelledby="intro-title"><div class="wrap">
+<div><p class="eyebrow">Mortgage operations / Business analytics</p><h1 id="intro-title">Isaiah Navarrete</h1>
+<p class="intro">I work in non-QM mortgage operations at Cake Mortgage, coordinating changes to loan pricing, terms, and fees in Encompass. I build Excel reports that show where files get held up. I’m a CSUN Business Analytics grad interested in mortgage pricing and capital markets.</p>
+<div class="cta"><a class="btn primary" href="assets/resume.pdf" download="Isaiah-Navarrete-Resume.pdf">Download résumé (PDF)</a><a class="btn" href="#projects">View projects</a></div></div>
+<aside class="workflow" aria-label="Mortgage operations at Cake"><p><strong>How I work with loan changes</strong></p><ol>
+<li><div><strong>Review the request</strong><small>Verify changes to pricing, loan terms, fees, or programs.</small></div></li>
+<li><div><strong>Update the disclosure</strong><small>Check fee tolerances and prepare revised disclosures when needed.</small></div></li>
+<li><div><strong>Track turnaround</strong><small>Use Excel reporting to spot bottlenecks across the workflow.</small></div></li></ol></aside>
+</div></section>
+<div class="wrap">
+<section class="section" id="experience"><div class="section-head"><p class="num">01 / Experience</p><h2>Mortgage operations &amp; reporting</h2></div>
+<div class="experience"><article class="tile current"><p class="label">Current role · Sept 2025 to present</p><h3>Disclosure Analyst</h3><p class="muted">Cake Mortgage · Chatsworth, CA</p><ul>
+<li>Coordinate time-sensitive pricing, loan-term, fee, and program changes for non-QM loans.</li>
+<li>Prepare and review Loan Estimates and Closing Disclosures, and resolve fee discrepancies against TRID tolerance rules.</li>
+<li>Built an Excel dashboard with Power Query, Power Pivot, DAX, and VBA to track processing times and identify bottlenecks.</li>
+</ul></article><div class="past">
+<article class="tile"><p class="label">Feb to Sept 2025</p><h3>Mailroom Supervisor</h3><p class="muted">Lewis, Marenstein, Wicke, Sherwin &amp; Lee, LLP</p><p>Promoted from File Clerk. Trained staff and coordinated workflows for sensitive legal documents.</p></article>
+<article class="tile"><p class="label">Aug 2021 to July 2024</p><h3>Dean’s Student Assistant</h3><p class="muted">California State University, Northridge</p><p>Built Excel scheduling trackers to streamline administrative work.</p></article></div></div></section>
+<section class="section" id="projects"><div class="section-head"><p class="num">02 / Projects</p><h2>Selected analytics projects</h2></div><div class="projects">
+<article class="tile project"><span class="label">Classification</span><h3>Kickstarter Success Prediction</h3><p class="muted">Cleaned campaign data, engineered features, and used logistic regression and decision trees to model campaign outcomes.</p><a href="https://github.com/IsaiahNav/Kickstarter-Project-Analysis">View Kickstarter project on GitHub ↗</a></article>
+<article class="tile project"><span class="label">Regression</span><h3>Sleep and Health Analysis</h3><p class="muted">Used Python to clean and visualize data, then modeled how sleep patterns relate to health indicators.</p><a href="https://github.com/IsaiahNav/Sleep-and-Health-Analysis">View sleep project on GitHub ↗</a></article>
+<article class="tile project"><span class="label">Predictive modeling</span><h3>Stroke Analysis</h3><p class="muted">Built classification models in Python to explore stroke risk and examined which features contributed to predictions.</p><a href="https://github.com/IsaiahNav/Stroke-Analysis">View stroke project on GitHub ↗</a></article>
+</div></section>
+<section class="section" id="education"><div class="section-head"><p class="num">03 / Education &amp; tools</p><h2>Analytics background</h2></div><div class="edu">
+<article class="tile"><p class="label">Class of 2024</p><h3>California State University, Northridge</h3><p class="muted">B.S. in Business Analytics</p><p>Coursework in predictive analytics, machine learning, and data visualization.</p></article>
+<article class="tile"><h3>Tools</h3><ul class="tags"><li>Excel</li><li>Power Query</li><li>Power Pivot</li><li>DAX</li><li>VBA</li><li>Encompass</li><li>Python</li><li>Tableau</li><li>SQL</li></ul></article></div></section>
+</div></main>
+<footer class="footer" id="contact"><div class="wrap"><p class="eyebrow">04 / Contact</p><h2>Get in touch</h2><p>Based in Los Angeles, CA.</p><div class="footer-links"><a href="mailto:isaiahrnav@gmail.com">Email Isaiah</a><a href="https://www.linkedin.com/in/isaiahnavarrete">LinkedIn</a><a href="https://github.com/IsaiahNav">GitHub</a><a href="assets/resume.pdf" download="Isaiah-Navarrete-Resume.pdf">Download résumé (PDF)</a></div></div></footer>
+</body></html>
